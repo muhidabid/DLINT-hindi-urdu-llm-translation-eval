@@ -1,0 +1,7 @@
+﻿lang,model,n,mqm_mean,sqm_mean,minor_per_sent,major_per_sent,critical_per_sent
+Hindi,Claude,14,0.0,100.0,0.0,0.0,0.0
+Hindi,Gpt,12,0.36233333333333334,99.63766666666668,0.25,0.0,0.0
+Hindi,Gemini,11,0.9506363636363637,99.04936363636362,0.5454545454545454,0.0,0.0
+Urdu,Claude,7,0.0,100.0,0.0,0.0,0.0
+Urdu,Gemini,9,0.0,100.0,0.0,0.0,0.0
+Urdu,Gpt,7,0.0,100.0,0.0,0.0,0.0
